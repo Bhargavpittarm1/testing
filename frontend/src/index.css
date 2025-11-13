@@ -1,0 +1,28 @@
+:root{
+  --max-width: 900px;
+}
+body{
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  margin:0;
+  padding:20px;
+  background:#f7f7fb;
+  color:#111827;
+}
+.app-container{
+  max-width: var(--max-width);
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.06);
+}
+header h1{ margin: 0 0 12px 0; }
+form input, form button{
+  padding:8px 10px;
+  margin:6px 6px 6px 0;
+  border-radius:6px;
+  border:1px solid #e5e7eb;
+}
+table{ width:100%; border-collapse:collapse; margin-top:12px; }
+th, td{ text-align:left; padding:8px; border-bottom:1px solid #eef2f7; }
+.actions button{ margin-right:8px; }
